@@ -6,6 +6,8 @@ permalink: /research/
 ## Working papers
 
 ### A Taxing Dilemma: Land Take, Fiscal Revenues and Municipal Budgets
+<p style="font-size: 0.85em; margin-top: 0.2em; margin-bottom: 0.5em;"><a href="https://sciencespo.hal.science/hal-05888982">Working paper (HAL)</a></p>
+
 <details>
   <summary>Abstract</summary>
   <div style="font-size: 0.9em; margin-bottom: 1em; text-align: justify;">
